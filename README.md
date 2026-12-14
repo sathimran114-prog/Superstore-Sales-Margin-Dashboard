@@ -59,7 +59,7 @@ The Excel workbook contains three worksheets:
 
 ## 🖼️ Dashboard Preview
 
-![Superstore Sales & Margin Dashboard](images/superstore-dashboard.png)
+![Superstore Sales & Margin Dashboard](superstore-dashboard.png)
 
 ## 💡 Key Insights
 
